@@ -37,7 +37,7 @@ student-gpa-calculator/
 ### Run Locally
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com<your-username>/student-gpa-calculator.git
+   https://github.com/Ericko3414/student-gpa-calculator/blob/main/README.md
    ```
 2. Open `index.html` directly in any web browser (Chrome, Firefox, Safari, Edge).
 
