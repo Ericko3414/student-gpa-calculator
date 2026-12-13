@@ -1,38 +1,60 @@
-# Student GPA & Grade Calculator Suite
+# 🎓 Student GPA & Grade Calculator
 
-A fast, mobile-friendly web suite of free academic calculators built for college, university, and high school students worldwide. Designed with zero external dependencies for instant loading on any browser or device.
+A lightweight, fast, and responsive web application that helps university and college students calculate their **Semester/Cumulative GPA**, **Weighted Course Grades**, and **Required Final Exam Scores** across multiple international grading systems.
 
-**Live Website:** https://github.com/Ericko3414/Student---gpa---Calculator-/blob/main/README.md
+🌐 **Live Demo:** `https://<your-username>.github.io/student-gpa-calculator/`
 
-## Included Calculators
+---
 
-| Tool | Description | Direct Link |
-| :--- | :--- | :--- |
-| Semester & Cumulative GPA Calculator | Calculates semester and overall cumulative GPA on a standard 4.0 scale using course grades and credit hours. | https://github.com/Ericko3414/Student---gpa---Calculator-/blob/main/README.md |
-| Final Exam Grade Calculator | Determines the exact score needed on a final exam to achieve a target overall course grade. | https://github.com/Ericko3414/Student---gpa---Calculator-/blob/main/README.md |
-| Weighted Grade Calculator | Computes current or final course averages across weighted categories (homework, quizzes, midterms, exams). | https://github.io |
+## ✨ Features
 
-## Key Features
+* **🌍 Global University Grading Scales:** Built-in support for regional scales across **Africa** (Kenya 4.0, Nigeria 5.0, Ghana 4.0, South Africa, Uganda 5.0), **North America** (USA & Canada 4.0), **Europe** (UK Degree Classification, Germany 1.0–5.0), **Asia** (India 10.0 CGPA, China 4.0), and **Oceania** (Australia 7.0, New Zealand 9.0).
+* **📊 Multiple Academic Tools:**
+  * **GPA Calculator (`index.html`):** Add or remove courses dynamically with custom credit hours and automatic quality point computation.
+  * **Weighted Grade Calculator (`weighted-grade.html`):** Calculate overall course grades based on assignment, CAT/midterm, and exam weights.
+  * **Final Grade Calculator (`final-grade.html`):** Find out the exact score needed on your final exam to achieve your target grade.
+* **⚡ Zero Dependencies:** Built with pure HTML5, CSS3, and Vanilla JavaScript for instant loading on both mobile and desktop browsers.
+* **🔍 SEO & Search Ready:** Configured with semantic HTML, meta descriptions, `sitemap.xml`, and Google Search Console verification.
 
-* **Instant Real-Time Results:** Updates GPA, required exam scores, and letter grades automatically as you type.
-* **Mobile-First Dark UI:** Clean, high-contrast interface optimized for smartphones, tablets, and desktops.
-* **Privacy-Focused:** All calculations run 100% locally in your browser with no sign-ups or stored student data.
-* **Lightweight & Fast:** Built with pure HTML5, CSS3, and vanilla JavaScript for near-instant load times worldwide.
+---
 
-## Project Structure
+## 🗂️ Project Structure
 
 ```text
 student-gpa-calculator/
-├── index.html
-├── final-grade-calculator.html
-├── weighted-grade-calculator.html
-└── README.md
+├── index.html            # Main Global GPA Calculator
+├── weighted-grade.html   # Weighted Course Grade Calculator
+├── final-grade.html      # Final Exam Target Score Calculator
+├── privacy.html          # Privacy Policy & Ad Disclosure
+├── sitemap.xml           # XML Sitemap for Search Engines
+└── README.md             # Project Documentation
 ```
 
-## Future Roadmap
+---
 
-* Add 5.0 / Weighted AP & Honors GPA toggle options.
-* Add About & Privacy Policy pages for web compliance and ad network readiness.
-* Expand with a Percentage-to-GPA Conversion Table for international grading systems.
+## 🚀 How to Run or Deploy
 
-Built and maintained by [@ericko3414](https://github.com/Ericko3414/Student---gpa---Calculator-/blob/main/README.md).
+### Run Locally
+1. Clone or download this repository:
+   ```bash
+   git clone https://github.com<your-username>/student-gpa-calculator.git
+   ```
+2. Open `index.html` directly in any web browser (Chrome, Firefox, Safari, Edge).
+
+### Deploy on GitHub Pages
+1. Push your files to your `student-gpa-calculator` GitHub repository.
+2. Go to **Settings > Pages** in your repository.
+3. Under **Source**, select **Deploy from a branch**, choose `main` (root `/`), and click **Save**.
+4. Your live site will be published at `https://<your-username>.github.io/student-gpa-calculator/`.
+
+---
+
+## 🧮 How GPA Is Calculated
+
+$$\text{GPA} = \frac{\sum (\text{Course Credit Hours} \times \text{Grade Point Value})}{\sum \text{Total Credit Hours}}$$
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
