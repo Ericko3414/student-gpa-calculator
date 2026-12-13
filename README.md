@@ -2,7 +2,7 @@
 
 A lightweight, fast, and responsive web application that helps university and college students calculate their **Semester/Cumulative GPA**, **Weighted Course Grades**, and **Required Final Exam Scores** across multiple international grading systems.
 
-🌐 **Live Demo:** `https://<your-username>.github.io/student-gpa-calculator/`
+🌐 **Live Demo:** ` https://ericko3414.github.io/student-gpa-calculator/ `
 
 ---
 
